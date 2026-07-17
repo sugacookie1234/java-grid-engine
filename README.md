@@ -1,13 +1,14 @@
-# 2D Grid-Based Spatial Movement Engine
+# 2D Grid-Based Arcade & Spatial Movement Engine
 
-A lightweight, tutorial-free 2D grid matrix simulation engineered in raw Java. Built entirely from scratch to demonstrate low-level state tracking, programmatic boundary gating, and system logic separation without relying on visual game viewports.
+A robust, tutorial-free 2D grid matrix arcade simulation engineered in raw Java. Built entirely from scratch to demonstrate advanced state architecture, decoupled data processing layers, dynamic conditional inputs, and random algorithmic distribution.
 
-## 🛠️ Core Engineering Features
+## 🛠️ Advanced Architectural Features
 
-*   **Discrete Matrix State Tracking:** Uses a primitive coordinate tracking architecture (`playerRow`, `playerCol`) mapped dynamically to a data-driven 2D character array matrix.
-*   **Bulletproof Boundary Gates:** Implements strict conditional if-statement filters before updating positional values to prevent runtime index memory crashes (`ArrayIndexOutOfBoundsException`).
-*   **Infinite Execution Loop:** Utilises a highly optimised continuous loop process to intercept keyboard inputs (`W, A, S, D, Q`), update coordinate states, and trigger real-time screen re-rendering.
+*   **Multi-Loop Lifecycle Architecture:** Implements a dual-nested execution system. A master loop controls the application's overall persistence and game state resets, while an inner engine loop governs real-time player movement ticks.
+*   **Decoupled Multi-Layer Matrix Design:** Separates the **Presentation Layer** (a $5 \times 5$ visual character array) completely from the hidden **Data Layer** (a $5 \times 5$ boolean grid that dynamically maps active structural threats).
+*   **Algorithmic Threat Distribution (Mystery Mode):** Utilizes a dynamic range formula built on top of `Math.random()` to automatically scale spatial hazards between 1 and 23 active nodes, strictly validating positioning tags to prevent overlapping or invalid spawn overrides.
+*   **Interactive State Restoration:** Integrates standard console scanners to catch terminal inputs, evaluate game-over boundaries, manage replay operations, and cleanly clear index allocations without performance degradation.
 
-## 🧠 What I Learned & AI Co-Piloting
+## 🧠 Strategic Development Insights
 
-During development, I leveraged AI tools as structural assistants to optimise logic paths. A key engineering challenge occurred when tracking loop operations—navigating the threshold between standard evaluation gates (`if`) and continuous loop blocks (`while`). Managing this boundary helped refine my understanding of sequential thread execution and computer logic limits.
+By shifting from basic conditional tracking to a dual-layered matrix model, this project demonstrates an understanding of scalable data architecture. Managing nested loops to allow endless play sessions—even after game-over conditions are met—shows how to manipulate application thread control flags cleanly without causing runtime memory overhead or buffer leaks.
