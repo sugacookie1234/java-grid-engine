@@ -65,6 +65,7 @@ public class Main {
                 }
             }
 
+            System.out.println("Objective: Move your player to the G square without exploding.");
             System.out.println("Setup Complete! Press Enter to start running the maze...");
             scanner.nextLine(); // Clear scanner buffer trailing lines
             scanner.nextLine();
